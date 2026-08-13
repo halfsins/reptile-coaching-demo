@@ -12,10 +12,10 @@ importers:
         specifier: ^3.0.73
         version: 3.0.94(zod@4.4.3)
       '@ai-sdk/react':
-        specifier: ^3.0.210
+        specifier: ^3.0.252
         version: 3.0.252(react@19.2.4)(zod@4.4.3)
       ai:
-        specifier: ^6.0.208
+        specifier: ^6.0.250
         version: 6.0.250(zod@4.4.3)
       chunk-text:
         specifier: ^2.0.1
@@ -27,10 +27,10 @@ importers:
         specifier: 16.2.9
         version: 16.2.9(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       react:
-        specifier: 19.2.4
+        specifier: ^19.2.4
         version: 19.2.4
       react-dom:
-        specifier: 19.2.4
+        specifier: ^19.2.4
         version: 19.2.4(react@19.2.4)
       zod:
         specifier: ^4.4.3
@@ -43,7 +43,7 @@ importers:
         specifier: ^20
         version: 20.19.43
       '@types/react':
-        specifier: ^19
+        specifier: ^19.2.18
         version: 19.2.18
       '@types/react-dom':
         specifier: ^19
